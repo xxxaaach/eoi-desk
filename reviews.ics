@@ -1,0 +1,293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EOI Desk//Review Dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:OP00486223-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Review / Buildings / Ukraine / OP00486223
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-22
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00485313-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Review / Water / Nigeria / OP00485313
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-23
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00485313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486738-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Review / Other / Georgia / OP00486738
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-24
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486738
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486740-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Review / Agriculture / Georgia / OP00486740
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-24
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486928-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Review / Education / Agency: Pakistan / OP00486928
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-28
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486928
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486948-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Review / Buildings / Ukraine / OP00486948
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-28
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486948
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00484509-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Review / Buildings / Indonesia / OP00484509
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-29
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00484509
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486180-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Review / Governance / Syrian Arab Republic / OP00486180
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-30
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486180
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486494-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Review / Digital / Eastern and Southern Africa / OP00486494
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-30
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486517-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Review / Environment / Eastern and Southern Africa / OP00486517
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-30
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487000-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Review / Other / Pakistan / OP00487000
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-30
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487000
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487648-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Review / Education / Agency: Ukraine / OP00487648
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-30
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487648
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486493-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Review / Water / Cambodia / OP00486493
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-31
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486493
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486496-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Review / Water / Cambodia / OP00486496
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-31
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486496
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487774-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Review / Environment / Indonesia / OP00487774
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2026-12-31
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487774
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00486380-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Review / Water / Nigeria / OP00486380
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-07
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00486380
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487823-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Review / Water / India / OP00487823
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-11
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487823
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487038-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Review / Transport / Bangladesh / OP00487038
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-12
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487669-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Review / Digital / Agency: Kosovo / OP00487669
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-12
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487669
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487918-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Review / Water / Agency: Syrian Arab Republic / OP00487918
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-20
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487918
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487092-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Review / Environment / Western and Central Africa / OP00487092
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-22
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487092
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487094-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Review / Environment / Western and Central Africa / OP00487094
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-22
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487094
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487635-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Review / Finance / Agency: Fiji / OP00487635
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-22
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487635
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:OP00487311-review@eoi-desk.invalid
+DTSTAMP:20261218T143151Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Review / Transport / Bangladesh / OP00487311
+DESCRIPTION:Internal review only. Check the official notice and local clos
+ ing time. Listed date: 2027-01-27
+URL:https://projects.worldbank.org/en/projects-operations/procurement-deta
+ il/OP00487311
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
