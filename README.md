@@ -1,8 +1,8 @@
 # EOI Desk · consulting opportunities
 
-**26 firm notices · 10 topics · 66 source excerpts**
+**25 firm notices · 10 topics · 65 source excerpts**
 
-Screened 2026-12-19 UTC · latest notice date in the scan: 16-Dec-2026 · independent, AI-assisted pilot.
+Screened 2026-12-20 UTC · latest notice date in the scan: 16-Dec-2026 · independent, AI-assisted pilot.
 
 Which contracts match your firm’s experience? [Read shortlisting criteria](#shortlisting-criteria) from World Bank requests for expressions of interest (EOIs) below. Download the offline board for search, saved items and a two-stage bid cost calculator. No account, spreadsheet macros or external scripts required.
 
@@ -14,7 +14,6 @@ If the browser displays source text, save it as `index.html`, or download the ZI
 
 Date | Country or region | Topic | Assignment and source
 ---|---|---|---
-2026-12-23 | Nigeria | Water | [CONSULTANCY SERVICES FOR THE REVIEW AND UPDATE OF THE FEASIBILITY STUDY, PHASE 1 (EXISTING) DETAILED ENGINEERING DESIGN AND CONSTRUCTION SUPERVISION, PREPARATION OF PHASE II EXPANSION) AND UPDATE OF THE BALANGA IRRIGATION SCHEME.](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485313) · QCBS
 2026-12-24 | Georgia | Other | [Feasibility Study and Business Plan for Poti Free Industrial Zone](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486738) · LCS
 2026-12-24 | Georgia | Agriculture | [Feasibility Study: Domestic Cultivation of Malting Barley and Malt Production in Georgia](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486740) · LCS
 2026-12-28 | Agency: Pakistan | Education | [Hiring of Consultant Firm to Develop Early Childhood Care (ECE) Policy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486928) · CQS
@@ -44,12 +43,6 @@ Date | Country or region | Topic | Assignment and source
 ## Shortlisting criteria
 
 Selected passages only. Open the linked notice before assessing eligibility. The excerpts are not a complete checklist.
-
-### Nigeria · Water · [OP00485313](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485313)
-
-CONSULTANCY SERVICES FOR THE REVIEW AND UPDATE OF THE FEASIBILITY STUDY, PHASE 1 (EXISTING) DETAILED ENGINEERING DESIGN AND CONSTRUCTION SUPERVISION, PREPARATION OF PHASE II EXPANSION) AND UPDATE OF THE BALANGA IRRIGATION SCHEME. · QCBS · 2026-12-23
-
-> At least ten (10) years of corporate experience in water resources, dam and irrigation engineering consultancy;
 
 ### Georgia · Other · [OP00486738](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486738)
 
