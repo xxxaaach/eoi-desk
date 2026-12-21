@@ -1,8 +1,8 @@
 # EOI Desk · consulting opportunities
 
-**25 firm notices · 10 topics · 65 source excerpts**
+**23 firm notices · 10 topics · 60 source excerpts**
 
-Screened 2026-12-20 UTC · latest notice date in the scan: 16-Dec-2026 · independent, AI-assisted pilot.
+Screened 2026-12-21 UTC · latest notice date in the scan: 16-Dec-2026 · independent, AI-assisted pilot.
 
 Which contracts match your firm’s experience? [Read shortlisting criteria](#shortlisting-criteria) from World Bank requests for expressions of interest (EOIs) below. Download the offline board for search, saved items and a two-stage bid cost calculator. No account, spreadsheet macros or external scripts required.
 
@@ -14,8 +14,6 @@ If the browser displays source text, save it as `index.html`, or download the ZI
 
 Date | Country or region | Topic | Assignment and source
 ---|---|---|---
-2026-12-24 | Georgia | Other | [Feasibility Study and Business Plan for Poti Free Industrial Zone](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486738) · LCS
-2026-12-24 | Georgia | Agriculture | [Feasibility Study: Domestic Cultivation of Malting Barley and Malt Production in Georgia](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486740) · LCS
 2026-12-28 | Agency: Pakistan | Education | [Hiring of Consultant Firm to Develop Early Childhood Care (ECE) Policy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486928) · CQS
 2026-12-28 | Ukraine | Buildings | [Mykolaiv City: Clusters ML-02, ML-12, ML-16 and ML-18. Preparing technical assessments and design documentation for the capital repairs of the cluster of Multi-Family Buildings](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486948) · CQS
 2026-12-29 | Indonesia | Buildings | [Framework Agreement for Technical Assistance for Preparation of Technical Materials (MATEK) and Draft of Regional Head Regulation (RANPERKADA) for Detailed Spatial Plan (RDTR) - Mainstreamed Climate Resilience Fiscal Year 2027-2029](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484509) · LCS
@@ -43,24 +41,6 @@ Date | Country or region | Topic | Assignment and source
 ## Shortlisting criteria
 
 Selected passages only. Open the linked notice before assessing eligibility. The excerpts are not a complete checklist.
-
-### Georgia · Other · [OP00486738](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486738)
-
-Feasibility Study and Business Plan for Poti Free Industrial Zone · LCS · 2026-12-24
-
-> Have successfully completed at least five feasibility studies, business plans and/or economic assessments for free zones, industrial parks, logistics centres or comparable industrial developments within the last six (6) years;
-
-> Note: Bidders may participate as a joint venture (JV). Each JV member must demonstrate that it has completed at least one feasibility study, business plan, or economic assessment in a relevant sector within the last six years. The JV members must collectively demonstrate completion of at least five such assignments.
-
-> The firm shall submit a document signed by the head of the organisation summarising at least five assignments completed within the last six (6) years.
-
-### Georgia · Agriculture · [OP00486740](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486740)
-
-Feasibility Study: Domestic Cultivation of Malting Barley and Malt Production in Georgia · LCS · 2026-12-24
-
-> Have successfully completed at least five relevant assignments within the last six (6) years. Relevant assignments are those involving feasibility assessment, market analysis, business or economic analysis, investment assessment, supply chain development, or sector strategy in agriculture, agribusiness, malting, brewing, or food processing. At least one of the five assignments shall have been carried out in the malting or brewing sector.
-
-> Note: Bidders may participate as a joint venture (JV). Each JV member must demonstrate that it has completed at least one feasibility study, business plan, or economic assessment in a relevant sector within the last six years. The JV members must collectively demonstrate completion of at least five such assignments.
 
 ### Agency: Pakistan · Education · [OP00486928](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486928)
 
