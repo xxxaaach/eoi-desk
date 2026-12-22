@@ -2,7 +2,7 @@
 
 **23 firm notices · 10 topics · 60 source excerpts**
 
-Screened 2026-12-21 UTC · latest notice date in the scan: 16-Dec-2026 · independent, AI-assisted pilot.
+Screened 2026-12-22 UTC · latest notice date in the scan: 16-Dec-2026 · independent, AI-assisted pilot.
 
 Which contracts match your firm’s experience? [Read shortlisting criteria](#shortlisting-criteria) from World Bank requests for expressions of interest (EOIs) below. Download the offline board for search, saved items and a two-stage bid cost calculator. No account, spreadsheet macros or external scripts required.
 
